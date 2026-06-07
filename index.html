@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sky Frame Realty — Chicago's premier luxury real estate media studio. Photography, drone, FPV video, virtual tours, and cinematic listing content.">
+  <title>Sky Frame Realty | Chicago Luxury Real Estate Media</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,9..96,400;0,9..96,600;0,9..96,700;1,9..96,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="preloader" id="preloader">
+    <div class="preloader__inner">
+      <span class="preloader__logo">SF</span>
+      <span class="preloader__line"></span>
+    </div>
+  </div>
+
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#home" class="nav__logo">
+        <span class="nav__logo-mark">SF</span>
+        <span class="nav__logo-wordmark">
+          <span class="nav__logo-name">Sky Frame</span>
+          <span class="nav__logo-sub">Realty · Chicago</span>
+        </span>
+      </a>
+      <button class="nav__toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span><span></span>
+      </button>
+      <ul class="nav__menu" id="navMenu">
+        <li><a href="#home" class="nav__link active">Home</a></li>
+        <li><a href="#services" class="nav__link">Services</a></li>
+        <li><a href="#portfolio" class="nav__link">Portfolio</a></li>
+        <li><a href="#pricing" class="nav__link">Pricing</a></li>
+        <li><a href="#about" class="nav__link">About</a></li>
+        <li><a href="#faq" class="nav__link">FAQ</a></li>
+        <li><a href="#contact" class="nav__link">Contact</a></li>
+        <li><a href="#booking" class="btn btn--gold btn--sm nav__cta">Book a Shoot</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="hero__media">
+      <div class="hero__image" id="heroParallax"></div>
+      <div class="hero__gradient"></div>
+      <div class="hero__grain"></div>
+    </div>
+    <div class="hero__layout container">
+      <div class="hero__content">
+        <div class="hero__meta reveal">
+          <span class="hero__location">River North · Chicago</span>
+          <span class="hero__divider"></span>
+          <span class="hero__tag">Est. 2014</span>
+        </div>
+        <h1 class="hero__title reveal">
+          <span class="hero__title-line">Where Chicago's</span>
+          <span class="hero__title-line hero__title-line--accent">Finest Listings</span>
+          <span class="hero__title-line">Find Their Frame</span>
+        </h1>
+        <p class="hero__subtitle reveal">A boutique media studio for Gold Coast penthouses, Lincoln Park estates, and River North developments — delivering editorial photography, cinematic drone work, and immersive tours that command attention.</p>
+        <div class="hero__actions reveal">
+          <a href="#booking" class="btn btn--gold btn--lg">
+            <span>Schedule a Shoot</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+          <a href="#portfolio" class="btn btn--ghost btn--lg">Explore Work</a>
+        </div>
+      </div>
+      <div class="hero__panel reveal">
+        <div class="hero__panel-inner">
+          <p class="hero__panel-label">By the numbers</p>
+          <div class="hero__stats">
+            <div class="hero__stat">
+              <span class="hero__stat-number" data-count="920">0</span>
+              <span class="hero__stat-label">Chicago Properties</span>
+            </div>
+            <div class="hero__stat">
+              <span class="hero__stat-number" data-count="98">0</span>
+              <span class="hero__stat-suffix">%</span>
+              <span class="hero__stat-label">Agent Retention</span>
+            </div>
+            <div class="hero__stat">
+              <span class="hero__stat-number" data-count="12">0</span>
+              <span class="hero__stat-label">Years in Market</span>
+            </div>
+          </div>
+          <div class="hero__panel-footer">
+            <span>Serving Gold Coast · Lincoln Park · West Loop · Winnetka</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <a href="#services" class="hero__scroll" aria-label="Scroll down">
+      <span class="hero__scroll-text">Scroll</span>
+      <span class="hero__scroll-line"></span>
+    </a>
+  </section>
+
+  <!-- Trust Marquee -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track">
+      <span>@properties</span><span>Christie's International</span><span>Jameson Sotheby's</span><span>Baird & Warner</span><span>Coldwell Banker</span><span>Compass Chicago</span><span>Luxury Portfolio</span><span>Related Midwest</span>
+      <span>@properties</span><span>Christie's International</span><span>Jameson Sotheby's</span><span>Baird & Warner</span><span>Coldwell Banker</span><span>Compass Chicago</span><span>Luxury Portfolio</span><span>Related Midwest</span>
+    </div>
+  </div>
+
+  <!-- Services -->
+  <section class="section services" id="services">
+    <div class="container">
+      <div class="section__header section__header--left reveal">
+        <span class="section__number">01</span>
+        <div>
+          <p class="section__eyebrow">Capabilities</p>
+          <h2 class="section__title">Crafted for the<br><em>Luxury Market</em></h2>
+        </div>
+      </div>
+      <div class="services__grid">
+        <article class="service-card reveal">
+          <span class="service-card__num">01</span>
+          <div class="service-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"/><circle cx="12" cy="13" r="3"/></svg>
+          </div>
+          <h3 class="service-card__title">Real Estate Photography</h3>
+          <p class="service-card__desc">Editorial HDR imagery with architectural precision — natural light mastery, twilight exteriors, and magazine-grade retouching for Chicago's most discerning listings.</p>
+          <a href="#booking" class="service-card__link"><span>Reserve</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </article>
+        <article class="service-card reveal">
+          <span class="service-card__num">02</span>
+          <div class="service-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"/></svg>
+          </div>
+          <h3 class="service-card__title">Drone Photography</h3>
+          <p class="service-card__desc">FAA-certified aerial captures of lakefront estates, rooftop terraces, and skyline-adjacent properties — revealing scale, setting, and architectural presence.</p>
+          <a href="#booking" class="service-card__link"><span>Reserve</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </article>
+        <article class="service-card reveal">
+          <span class="service-card__num">03</span>
+          <div class="service-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+          </div>
+          <h3 class="service-card__title">FPV Drone Video</h3>
+          <p class="service-card__desc">Cinematic first-person flythroughs that sweep through grand foyers, spiral staircases, and penthouse terraces — immersive storytelling at its finest.</p>
+          <a href="#booking" class="service-card__link"><span>Reserve</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </article>
+        <article class="service-card reveal">
+          <span class="service-card__num">04</span>
+          <div class="service-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
+          </div>
+          <h3 class="service-card__title">360 Virtual Tours</h3>
+          <p class="service-card__desc">Matterport-quality immersive walkthroughs with custom branding — letting out-of-state buyers experience every room before they step foot in Chicago.</p>
+          <a href="#booking" class="service-card__link"><span>Reserve</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </article>
+        <article class="service-card reveal">
+          <span class="service-card__num">05</span>
+          <div class="service-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+          </div>
+          <h3 class="service-card__title">Floor Plans</h3>
+          <p class="service-card__desc">Laser-accurate 2D and 3D floor plans with branded styling — essential for buyers evaluating layout, flow, and square footage at a glance.</p>
+          <a href="#booking" class="service-card__link"><span>Reserve</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </article>
+        <article class="service-card reveal">
+          <span class="service-card__num">06</span>
+          <div class="service-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="2" y="2" width="20" height="20" rx="2.18"/><path d="M7 2v20M17 2v20M2 12h20"/></svg>
+          </div>
+          <h3 class="service-card__title">Social Media Reels</h3>
+          <p class="service-card__desc">Vertical cinematic content engineered for Instagram and LinkedIn — scroll-stopping edits that drive showings for Chicago's competitive luxury segment.</p>
+          <a href="#booking" class="service-card__link"><span>Reserve</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </article>
+      </div>
+      <div class="services__banner reveal">
+        <div class="services__banner-text">
+          <h3>Brokerage &amp; developer partnerships</h3>
+          <p>Volume pricing and dedicated production teams for Chicago's top-producing agents and new-construction teams.</p>
+        </div>
+        <a href="#contact" class="btn btn--gold">Request a Proposal</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio -->
+  <section class="section portfolio" id="portfolio">
+    <div class="container">
+      <div class="section__header reveal">
+        <span class="section__number">02</span>
+        <p class="section__eyebrow">Selected Work</p>
+        <h2 class="section__title">Chicago <em>Portfolio</em></h2>
+        <p class="section__desc">Curated projects across the city's most prestigious neighborhoods and price points.</p>
+      </div>
+      <div class="portfolio__filters reveal">
+        <button class="portfolio__filter active" data-filter="all">All Work</button>
+        <button class="portfolio__filter" data-filter="photography">Photography</button>
+        <button class="portfolio__filter" data-filter="drone">Drone</button>
+        <button class="portfolio__filter" data-filter="video">Video</button>
+        <button class="portfolio__filter" data-filter="tours">Virtual Tours</button>
+      </div>
+      <div class="portfolio__grid">
+        <article class="portfolio__item portfolio__item--featured reveal" data-category="photography">
+          <div class="portfolio__image" style="background-image: url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200&q=80')"></div>
+          <div class="portfolio__overlay">
+            <span class="portfolio__tag">Photography</span>
+            <h3>Gold Coast Penthouse</h3>
+            <p>Lake Michigan views · 4,200 sq ft · $3.8M</p>
+          </div>
+        </article>
+        <article class="portfolio__item reveal" data-category="drone">
+          <div class="portfolio__image" style="background-image: url('https://images.unsplash.com/photo-1477959858607-467e44295a2a?w=800&q=80')"></div>
+          <div class="portfolio__overlay">
+            <span class="portfolio__tag">Drone</span>
+            <h3>Streeterville Tower</h3>
+            <p>Aerial skyline context · Rooftop amenity deck</p>
+          </div>
+        </article>
+        <article class="portfolio__item reveal" data-category="video">
+          <div class="portfolio__image" style="background-image: url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800&q=80')"></div>
+          <div class="portfolio__overlay">
+            <span class="portfolio__tag">FPV Video</span>
+            <h3>Lincoln Park Estate</h3>
+            <p>Cinematic interior flythrough · Historic renovation</p>
+          </div>
+        </article>
+        <article class="portfolio__item reveal" data-category="tours">
+          <div class="portfolio__image" style="background-image: url('https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=800&q=80')"></div>
+          <div class="portfolio__overlay">
+            <span class="portfolio__tag">Virtual Tour</span>
+            <h3>Winnetka Manor</h3>
+            <p>Full Matterport · 6 bed · North Shore</p>
+          </div>
+        </article>
+        <article class="portfolio__item reveal" data-category="photography">
+          <div class="portfolio__image" style="background-image: url('https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=800&q=80')"></div>
+          <div class="portfolio__overlay">
+            <span class="portfolio__tag">Photography</span>
+            <h3>West Loop Loft</h3>
+            <p>Industrial luxury · Exposed brick · River views</p>
+          </div>
+        </article>
+        <article class="portfolio__item reveal" data-category="video">
+          <div class="portfolio__image" style="background-image: url('https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=800&q=80')"></div>
+          <div class="portfolio__overlay">
+            <span class="portfolio__tag">Social Reel</span>
+            <h3>River North Condo</h3>
+            <p>Instagram reel · 1.8M impressions</p>
+          </div>
+        </article>
+      </div>
+      <div class="portfolio__cta reveal">
+        <a href="#booking" class="btn btn--gold btn--lg">Elevate Your Listing</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="section testimonials">
+    <div class="container">
+      <div class="testimonials__header reveal">
+        <span class="section__number">—</span>
+        <p class="section__eyebrow">Client Voices</p>
+      </div>
+      <div class="testimonials__grid">
+        <blockquote class="testimonial reveal">
+          <p class="testimonial__quote">"Sky Frame transformed our Gold Coast listing. The twilight photography and FPV tour generated three offers within the first weekend — all above ask."</p>
+          <footer class="testimonial__author">
+            <span class="testimonial__name">Victoria Chen</span>
+            <span class="testimonial__role">Luxury Agent · @properties</span>
+          </footer>
+        </blockquote>
+        <blockquote class="testimonial reveal">
+          <p class="testimonial__quote">"The most polished media team in Chicago. Their attention to architectural detail and turnaround speed is unmatched in this market."</p>
+          <footer class="testimonial__author">
+            <span class="testimonial__name">Marcus Whitfield</span>
+            <span class="testimonial__role">Managing Broker · Jameson Sotheby's</span>
+          </footer>
+        </blockquote>
+        <blockquote class="testimonial reveal">
+          <p class="testimonial__quote">"We use Sky Frame for every new-construction launch. Their reels and virtual tours have become essential to our pre-sales strategy."</p>
+          <footer class="testimonial__author">
+            <span class="testimonial__name">Elena Rodriguez</span>
+            <span class="testimonial__role">Director of Sales · Related Midwest</span>
+          </footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section class="section pricing" id="pricing">
+    <div class="container">
+      <div class="section__header reveal">
+        <span class="section__number">03</span>
+        <p class="section__eyebrow">Investment</p>
+        <h2 class="section__title">Transparent <em>Pricing</em></h2>
+        <p class="section__desc">Every package includes professional editing, MLS-ready delivery, and a dedicated project manager.</p>
+      </div>
+      <div class="pricing__grid">
+        <article class="pricing-card reveal">
+          <div class="pricing-card__header">
+            <h3 class="pricing-card__name">Essential</h3>
+            <p class="pricing-card__ideal">Condos &amp; townhomes</p>
+          </div>
+          <div class="pricing-card__price">
+            <span class="pricing-card__amount"><sup>$</sup>395</span>
+            <span class="pricing-card__period">per property</span>
+          </div>
+          <ul class="pricing-card__features">
+            <li>30 HDR photographs</li>
+            <li>Twilight exterior session</li>
+            <li>2D floor plan</li>
+            <li>24-hour delivery</li>
+            <li>MLS &amp; print-ready files</li>
+          </ul>
+          <a href="#booking" class="btn btn--outline-light btn--block">Get Started</a>
+        </article>
+        <article class="pricing-card pricing-card--featured reveal">
+          <div class="pricing-card__badge">Most Requested</div>
+          <div class="pricing-card__header">
+            <h3 class="pricing-card__name">Premium</h3>
+            <p class="pricing-card__ideal">Luxury single-family &amp; high-rise</p>
+          </div>
+          <div class="pricing-card__price">
+            <span class="pricing-card__amount"><sup>$</sup>895</span>
+            <span class="pricing-card__period">per property</span>
+          </div>
+          <ul class="pricing-card__features">
+            <li>45 HDR photographs</li>
+            <li>Drone photo &amp; video</li>
+            <li>360° virtual tour</li>
+            <li>Detailed floor plan</li>
+            <li>Social media reel</li>
+            <li>Same-day delivery</li>
+          </ul>
+          <a href="#booking" class="btn btn--gold btn--block">Book Premium</a>
+        </article>
+        <article class="pricing-card reveal">
+          <div class="pricing-card__header">
+            <h3 class="pricing-card__name">Elite</h3>
+            <p class="pricing-card__ideal">Estates &amp; new construction</p>
+          </div>
+          <div class="pricing-card__price">
+            <span class="pricing-card__amount"><sup>$</sup>1,795</span>
+            <span class="pricing-card__period">per property</span>
+          </div>
+          <ul class="pricing-card__features">
+            <li>Unlimited HDR photography</li>
+            <li>FPV cinematic flythrough</li>
+            <li>Full Matterport tour</li>
+            <li>3D floor plans</li>
+            <li>Brand film (2–3 min)</li>
+            <li>Priority scheduling</li>
+            <li>Dedicated account manager</li>
+          </ul>
+          <a href="#booking" class="btn btn--outline-light btn--block">Inquire for Elite</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section about" id="about">
+    <div class="container about__grid">
+      <div class="about__visual reveal">
+        <div class="about__image" style="background-image: url('https://images.unsplash.com/photo-1494522358652-f30e66827760?w=900&q=80')"></div>
+        <div class="about__frame"></div>
+        <div class="about__badge">
+          <span class="about__badge-num">12+</span>
+          <span class="about__badge-text">Years in Chicago</span>
+        </div>
+      </div>
+      <div class="about__content reveal">
+        <span class="section__number">04</span>
+        <p class="section__eyebrow">Our Studio</p>
+        <h2 class="section__title">Chicago Born.<br><em>Architecturally Driven.</em></h2>
+        <p class="about__text">Founded in River North, Sky Frame Realty is the media studio Chicago's luxury agents trust when the listing demands more than standard photography. We understand Frank Lloyd Wright lines, pre-war moldings, and the light that hits a lakefront living room at golden hour.</p>
+        <p class="about__text">Our team of FAA-certified pilots, architectural photographers, and cinematic editors work exclusively in real estate — never weddings, never events. Just exceptional properties, exceptionally presented.</p>
+        <div class="about__highlights">
+          <div class="about__highlight">
+            <span class="about__highlight-number">920+</span>
+            <span class="about__highlight-label">Properties Captured</span>
+          </div>
+          <div class="about__highlight">
+            <span class="about__highlight-number">60+</span>
+            <span class="about__highlight-label">Brokerage Partners</span>
+          </div>
+          <div class="about__highlight">
+            <span class="about__highlight-number">24hr</span>
+            <span class="about__highlight-label">Standard Turnaround</span>
+          </div>
+        </div>
+        <a href="#booking" class="btn btn--gold">Partner With Us</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section faq" id="faq">
+    <div class="container">
+      <div class="section__header section__header--left reveal">
+        <span class="section__number">05</span>
+        <div>
+          <p class="section__eyebrow">FAQ</p>
+          <h2 class="section__title">Common <em>Questions</em></h2>
+        </div>
+      </div>
+      <div class="faq__list">
+        <div class="faq__item reveal">
+          <button class="faq__question" aria-expanded="false">
+            <span class="faq__num">01</span>
+            <span class="faq__text">How far in advance should I book?</span>
+            <svg class="faq__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 5v14M5 12h14"/></svg>
+          </button>
+          <div class="faq__answer"><p>We recommend 5–7 days for standard packages. Elite productions and same-day requests are accommodated when schedule permits — contact us directly for urgent Gold Coast or North Shore listings.</p></div>
+        </div>
+        <div class="faq__item reveal">
+          <button class="faq__question" aria-expanded="false">
+            <span class="faq__num">02</span>
+            <span class="faq__text">What areas of Chicago do you serve?</span>
+            <svg class="faq__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 5v14M5 12h14"/></svg>
+          </button>
+          <div class="faq__answer"><p>All Chicago neighborhoods plus North Shore suburbs — Winnetka, Glencoe, Lake Forest, and Hinsdale. Elite packages include travel throughout Illinois and select Midwest markets.</p></div>
+        </div>
+        <div class="faq__item reveal">
+          <button class="faq__question" aria-expanded="false">
+            <span class="faq__num">03</span>
+            <span class="faq__text">How long does a typical shoot take?</span>
+            <svg class="faq__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 5v14M5 12h14"/></svg>
+          </button>
+          <div class="faq__answer"><p>Essential: 1–1.5 hours. Premium: 2–3 hours. Elite estates may require a half-day depending on square footage, drone requirements, and staging coordination.</p></div>
+        </div>
+        <div class="faq__item reveal">
+          <button class="faq__question" aria-expanded="false">
+            <span class="faq__num">04</span>
+            <span class="faq__text">Do you provide staging guidance?</span>
+            <svg class="faq__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 5v14M5 12h14"/></svg>
+          </button>
+          <div class="faq__answer"><p>Every booking includes a pre-shoot checklist and on-site styling guidance. We partner with Chicago's top luxury stagers for full-service coordination upon request.</p></div>
+        </div>
+        <div class="faq__item reveal">
+          <button class="faq__question" aria-expanded="false">
+            <span class="faq__num">05</span>
+            <span class="faq__text">What is your media delivery timeline?</span>
+            <svg class="faq__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 5v14M5 12h14"/></svg>
+          </button>
+          <div class="faq__answer"><p>Essential: 24 hours. Premium: same-day or next-day. Elite: priority 24-hour delivery with a dedicated review call. Rush delivery available for an additional fee.</p></div>
+        </div>
+        <div class="faq__item reveal">
+          <button class="faq__question" aria-expanded="false">
+            <span class="faq__num">06</span>
+            <span class="faq__text">Can I use media across all platforms?</span>
+            <svg class="faq__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 5v14M5 12h14"/></svg>
+          </button>
+          <div class="faq__answer"><p>Yes. All packages include full commercial licensing for MLS, print collateral, digital advertising, social media, and brokerage marketing for the life of the listing.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="contact__intro reveal">
+        <span class="section__number">06</span>
+        <p class="section__eyebrow">Connect</p>
+        <h2 class="section__title">Let's Discuss<br>Your <em>Listing</em></h2>
+      </div>
+      <div class="contact__grid">
+        <div class="contact__info reveal">
+          <div class="contact__card">
+            <div class="contact__card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg></div>
+            <div><h3>Phone</h3><a href="tel:+13125550198">(838) 381-0964</a></div>
+          </div>
+          <div class="contact__card">
+            <div class="contact__card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg></div>
+            <div><h3>Email</h3><a href="mailto:hello@skyframerealty.com">hello@skyframerealty.com</a></div>
+          </div>
+          <div class="contact__card">
+            <div class="contact__card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg></div>
+            <div><h3>Studio</h3><p>435 N Michigan Ave, Suite 1200<br>Chicago, IL 60611</p></div>
+          </div>
+          <div class="contact__hours">
+            <h3>Hours</h3>
+            <p>Mon – Fri · 8:00 AM – 7:00 PM<br>Saturday · 9:00 AM – 5:00 PM<br>Sunday · By appointment</p>
+          </div>
+        </div>
+        <form class="contact__form reveal" id="contactForm">
+          <div class="form__group"><label for="contactName">Full Name</label><input type="text" id="contactName" name="name" required placeholder="Your name"></div>
+          <div class="form__row">
+            <div class="form__group"><label for="contactEmail">Email</label><input type="email" id="contactEmail" name="email" required placeholder="you@brokerage.com"></div>
+            <div class="form__group"><label for="contactPhone">Phone</label><input type="tel" id="contactPhone" name="phone" placeholder="(312) 000-0000"></div>
+          </div>
+          <div class="form__group"><label for="contactSubject">Subject</label><input type="text" id="contactSubject" name="subject" required placeholder="Custom package inquiry"></div>
+          <div class="form__group"><label for="contactMessage">Message</label><textarea id="contactMessage" name="message" rows="5" required placeholder="Tell us about your property..."></textarea></div>
+          <button type="submit" class="btn btn--gold btn--block">Send Message</button>
+          <p class="form__success" id="contactSuccess" hidden>Thank you — we'll respond within 24 hours.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Booking -->
+  <section class="section booking" id="booking">
+    <div class="container">
+      <div class="booking__wrapper reveal">
+        <div class="booking__intro">
+          <span class="section__number">07</span>
+          <p class="section__eyebrow">Reserve</p>
+          <h2 class="section__title">Book Your <em>Shoot</em></h2>
+          <p class="section__desc">Submit your request and our team will confirm within 2 hours during business hours.</p>
+          <ul class="booking__benefits">
+            <li>Complimentary pre-shoot consultation</li>
+            <li>Flexible rescheduling — no fees</li>
+            <li>100% satisfaction guarantee</li>
+          </ul>
+        </div>
+        <form class="booking__form" id="bookingForm">
+          <div class="form__row">
+            <div class="form__group"><label for="bookingName">Full Name *</label><input type="text" id="bookingName" name="name" required placeholder="Your name"></div>
+            <div class="form__group"><label for="bookingEmail">Email *</label><input type="email" id="bookingEmail" name="email" required placeholder="you@email.com"></div>
+          </div>
+          <div class="form__row">
+            <div class="form__group"><label for="bookingPhone">Phone *</label><input type="tel" id="bookingPhone" name="phone" required placeholder="(312) 000-0000"></div>
+            <div class="form__group"><label for="bookingCompany">Brokerage</label><input type="text" id="bookingCompany" name="company" placeholder="Your brokerage"></div>
+          </div>
+          <div class="form__group"><label for="bookingAddress">Property Address *</label><input type="text" id="bookingAddress" name="address" required placeholder="123 N Lake Shore Dr, Chicago, IL"></div>
+          <div class="form__row">
+            <div class="form__group">
+              <label for="bookingPackage">Package *</label>
+              <select id="bookingPackage" name="package" required>
+                <option value="">Select package</option>
+                <option value="essential">Essential — $395</option>
+                <option value="premium">Premium — $895</option>
+                <option value="elite">Elite — $1,795</option>
+                <option value="custom">Custom Quote</option>
+              </select>
+            </div>
+            <div class="form__group"><label for="bookingDate">Preferred Date *</label><input type="date" id="bookingDate" name="date" required></div>
+          </div>
+          <div class="form__group">
+            <label>Additional Services</label>
+            <div class="form__checkboxes">
+              <label class="form__checkbox"><input type="checkbox" name="services" value="photography"><span>Photography</span></label>
+              <label class="form__checkbox"><input type="checkbox" name="services" value="drone-photo"><span>Drone Photography</span></label>
+              <label class="form__checkbox"><input type="checkbox" name="services" value="fpv"><span>FPV Drone Video</span></label>
+              <label class="form__checkbox"><input type="checkbox" name="services" value="virtual-tour"><span>360 Virtual Tours</span></label>
+              <label class="form__checkbox"><input type="checkbox" name="services" value="floor-plans"><span>Floor Plans</span></label>
+              <label class="form__checkbox"><input type="checkbox" name="services" value="reels"><span>Social Media Reels</span></label>
+            </div>
+          </div>
+          <div class="form__group"><label for="bookingNotes">Notes</label><textarea id="bookingNotes" name="notes" rows="3" placeholder="Property size, access instructions, special requests..."></textarea></div>
+          <button type="submit" class="btn btn--gold btn--lg btn--block">Confirm Booking Request</button>
+          <p class="form__success" id="bookingSuccess" hidden>Request received — we'll confirm your shoot shortly.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer__top container">
+      <div class="footer__brand">
+        <a href="#home" class="nav__logo">
+          <span class="nav__logo-mark">SF</span>
+          <span class="nav__logo-wordmark">
+            <span class="nav__logo-name">Sky Frame</span>
+            <span class="nav__logo-sub">Realty · Chicago</span>
+          </span>
+        </a>
+        <p>Chicago's boutique studio for luxury real estate media — photography, drone, video, and immersive tours.</p>
+      </div>
+      <div class="footer__links"><h4>Navigate</h4><ul><li><a href="#services">Services</a></li><li><a href="#portfolio">Portfolio</a></li><li><a href="#pricing">Pricing</a></li><li><a href="#about">About</a></li></ul></div>
+      <div class="footer__links"><h4>Support</h4><ul><li><a href="#faq">FAQ</a></li><li><a href="#contact">Contact</a></li><li><a href="#booking">Book a Shoot</a></li></ul></div>
+      <div class="footer__cta"><h4>Ready to list?</h4><a href="#booking" class="btn btn--gold">Schedule Now</a></div>
+    </div>
+    <div class="footer__bottom container">
+      <p>&copy; 2026 Sky Frame Realty · Chicago, IL</p>
+      <div class="footer__social">
+        <a href="#" aria-label="Instagram"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+        <a href="#" aria-label="YouTube"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22.54 6.42a2.78 2.78 0 00-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 00-1.94 2A29 29 0 001 12a29 29 0 00.46 5.58 2.78 2.78 0 001.94 2C5.12 20 12 20 12 20s6.88 0 8.6-.46a2.78 2.78 0 001.94-2A29 29 0 0023 12a29 29 0 00-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="currentColor" stroke="none"/></svg></a>
+        <a href="#" aria-label="LinkedIn"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-4 0v7h-4v-7a6 6 0 016-6zM2 9h4v12H2zM4 6a2 2 0 100-4 2 2 0 000 4z"/></svg></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
